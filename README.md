@@ -72,11 +72,12 @@ git clone [https://github.com/marciodecarvalho/orbitguard.git](https://github.co
 cd orbitguard
 Executar a aplicação no terminal:
 python sistema.py
-
 ---
 
 ## 🔗 Links e Recursos
+
 Repositório GitHub: https://github.com/marciodecarvalho/orbitguard
+
 Vídeo Demonstrativo: https://youtu.be/hs9Kyag4DRU
 
 ---
