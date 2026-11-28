@@ -319,14 +319,13 @@ BG_BLACK   = "\033[40m"
 
 # Arte ASCII: Satélite OrbitGuard
 ARTE_ASCII = rf"""{CYAN}{BOLD}
-       .---.          
-      /  .  \         .-----------------------------------------.
-
-     |\_/|\_/|       |   {YELLOW}ORBITGUARD v1.0 - SENSORIAMENTO LEO{CYAN}    |
-     |   |   |  ==== |   {WHITE}Sistema de Monitoramento e Triagem{CYAN}     |
-     |\_/|\_/|       '-----------------------------------------'
-      \  '  /         
-       '---'          
+                 
+                 
+                 
+                .-----------------------------------------.
+                |   {YELLOW}ORBITGUARD v1.0 - SENSORIAMENTO LEO{CYAN}   |
+                |   {WHITE}Sistema de Monitoramento e Triagem{CYAN}    |
+                '-----------------------------------------'
 {RESET}"""
 
 def limpar_tela():
