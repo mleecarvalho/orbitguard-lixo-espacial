@@ -67,11 +67,13 @@ Para avaliar quantitativamente a eficiência computacional das técnicas de busc
 ---
 
 ## 🚀 Como Executar o Projeto
+
 Clonar o repositório:
 git clone [https://github.com/marciodecarvalho/orbitguard.git](https://github.com/marciodecarvalho/orbitguard.git)
 cd orbitguard
 Executar a aplicação no terminal:
 python sistema.py
+
 ---
 
 ## 🔗 Links e Recursos
