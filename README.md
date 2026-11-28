@@ -77,7 +77,7 @@ python sistema.py
 
 ## 🔗 Links e Recursos
 Repositório GitHub: https://github.com/marciodecarvalho/orbitguard
-Vídeo Demonstrativo: (Link a ser inserido na Etapa 10)
+Vídeo Demonstrativo: https://youtu.be/hs9Kyag4DRU
 
 ---
 
