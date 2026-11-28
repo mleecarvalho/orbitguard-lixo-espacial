@@ -66,22 +66,6 @@ Para avaliar quantitativamente a eficiência computacional das técnicas de busc
 
 ---
 
-## 📋 Tabela de Rastreamento do Desenvolvimento
-
-| Etapa | Componente / Foco Técnico | Mensagem de Commit Padrão | Status |
-| :---: | :--- | :--- | :---: |
-| **Etapa 1** | Base inicial em `detritos.csv` com registros fictícios formatados. | `feat: adiciona base de dados inicial em arquivo CSV (detritos.csv)` | **CONCLUÍDO** |
-| **Etapa 2** | Funções `carregar_dados()` / `salvar_dados()` e menu TUI base em `sistema.py`. | `feat: implementa leitura e listagem de dados do arquivo CSV em sistema.py` | **CONCLUÍDO** |
-| **Etapa 3** | Função `cadastrar_detrito()` com validações estritas de regras de negócio. | `feat: adiciona funcao de cadastro de detritos com validacao de regras` | **CONCLUÍDO** |
-| **Etapa 4** | Algoritmos de Busca Sequencial e Binária (iterativa/recursiva) em `busca_ordenacao.py`. | `feat: implementa busca sequencial e binaria iterativa/recursiva` | **CONCLUÍDO** |
-| **Etapa 5** | Algoritmos manuais de Ordenação por Inserção e Bolha em `busca_ordenacao.py`. | `feat: implementa ordenacao por insercao e bolha para ranking` | **CONCLUÍDO** |
-| **Etapa 6** | Módulo `pilha_alertas.py` para gestão de alertas de colisão (Pilha LIFO). | `feat: implementa pilha para auditoria de alertas de colisaos recentes` | **CONCLUÍDO** |
-| **Etapa 7** | Experimento comparativo de desempenho contabilizando contagem de comparações. | `feat: adiciona relatorio de comparacao de desempenho das buscas` | **CONCLUÍDO** |
-| **Etapa 8** | Refatoração visual da interface TUI/Clipper, formatação de tabelas e menus ASCII. | `style: finaliza interface TUI estilo Clipper com bordas ASCII e relatorios` | **CONCLUÍDO** |
-| **Etapa 9** | Elaboração do relatório científico (artigo de 15 a 25 páginas) nas normas ABNT. | `docs: finaliza relatorio de artigo cientifico do projeto integrador` | **CONCLUÍDO** |
-| **Etapa 10** | Gravação do vídeo demonstrativo (3 a 5 min) e publicação dos links. | `docs: adiciona link do video demonstrativo no README e artigo` | **PENDENTE** |
----
-
 ## 🚀 Como Executar o Projeto
 Clonar o repositório:
 git clone [https://github.com/marciodecarvalho/orbitguard.git](https://github.com/marciodecarvalho/orbitguard.git)
